@@ -138,3 +138,5 @@ This project is open-source and available under the **MIT License**.
 ## 💡 Inspiration
 
 This project is inspired by the need for a quick and minimal way to monitor GitHub activity without opening the browser.
+
+> Here is the link of the project challenge: https://roadmap.sh/projects/github-user-activity
